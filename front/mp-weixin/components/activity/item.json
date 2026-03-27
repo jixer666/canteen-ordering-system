@@ -1,0 +1,7 @@
+{
+  "usingComponents": {
+    "uv-tags": "/uni_modules/uv-tags/components/uv-tags/uv-tags",
+    "uv-text": "/uni_modules/uv-text/components/uv-text/uv-text"
+  },
+  "component": true
+}

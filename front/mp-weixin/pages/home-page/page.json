@@ -1,0 +1,15 @@
+{
+  "navigationBarTitleText": "欢迎光临",
+  "navigationBarBackgroundColor": "#f7d45f",
+  "usingComponents": {
+    "uv-tabs": "/uni_modules/uv-tabs/components/uv-tabs/uv-tabs",
+    "activity": "/components/activity/activity",
+    "comment": "/components/comment/comment",
+    "cart": "/pages/home-page/components/shopping-cart",
+    "details": "/pages/home-page/components/goods-details",
+    "home": "/pages/skeleton-view/home",
+    "input-box": "/components/comment/input-box",
+    "comment-popup": "/components/comment/comment-popup",
+    "activity-popup": "/components/activity/activity-popup"
+  }
+}

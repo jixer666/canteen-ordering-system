@@ -1,0 +1,1 @@
+<view class="data-v-49203ec4"><block wx:for="{{list}}" wx:for-item="item" wx:for-index="index" wx:key="id"><block class="data-v-49203ec4"><item vue-id="{{'4a2fca7c-1-'+index}}" info="{{item}}" class="data-v-49203ec4" bind:__l="__l"></item></block></block></view>

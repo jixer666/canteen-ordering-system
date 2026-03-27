@@ -1,0 +1,7 @@
+{
+  "usingComponents": {
+    "uv-popup": "/uni_modules/uv-popup/components/uv-popup/uv-popup",
+    "uv-tags": "/uni_modules/uv-tags/components/uv-tags/uv-tags"
+  },
+  "component": true
+}

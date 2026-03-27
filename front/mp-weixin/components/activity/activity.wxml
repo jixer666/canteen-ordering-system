@@ -1,0 +1,1 @@
+<view class="data-v-18a25ae4"><block wx:for="{{list}}" wx:for-item="item" wx:for-index="index" wx:key="id"><block class="data-v-18a25ae4"><item vue-id="{{'08acfabc-1-'+index}}" info="{{item}}" data-event-opts="{{[['^click',[['e0']]]]}}" data-event-params="{{({item})}}" bind:click="__e" class="data-v-18a25ae4" bind:__l="__l"></item></block></block></view>

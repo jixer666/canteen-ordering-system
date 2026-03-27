@@ -1,0 +1,1 @@
+<view data-event-opts="{{[['tap',[['onclick',['$event']]]]]}}" class="comment-box data-v-78f2e9ed" bindtap="__e"><view class="placeholder data-v-78f2e9ed">快来写一条评论吧~</view><uv-icon vue-id="b52a568e-1" name="edit-pen" size="54rpx" color="#bfbfbf" class="data-v-78f2e9ed" bind:__l="__l"></uv-icon></view>

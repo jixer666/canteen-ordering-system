@@ -1,0 +1,7 @@
+{
+  "usingComponents": {
+    "uv-icon": "/uni_modules/uv-icon/components/uv-icon/uv-icon",
+    "uv-rate": "/uni_modules/uv-rate/components/uv-rate/uv-rate"
+  },
+  "component": true
+}

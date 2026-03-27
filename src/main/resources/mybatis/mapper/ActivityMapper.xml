@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.java1234.mapper.ActivityMapper">
+
+    <resultMap type="com.java1234.entity.Activity" id="ActivityResult">
+        <association property="type" column="typeId" select="com.java1234.mapper.ActivityMapper.findById"></association>
+    </resultMap>
+
+    <select id="list" parameterType="Map" resultMap="ActivityResult">
+        select * from activity
+        <if test="start!=null and pageSize!=null">
+            limit #{start},#{pageSize}
+        </if>
+
+    </select>
+    <select id="getTotal"
+            parameterType="Map" resultType="Long">
+
+        select count(*) from activity
+    </select>
+
+
+</mapper>
